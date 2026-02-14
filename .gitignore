@@ -1,0 +1,15 @@
+# k6 binary
+bin/
+
+# Test results & output
+results/
+*.json
+smoke-test-*.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
