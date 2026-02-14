@@ -26,17 +26,12 @@ export const CONFIG = {
     odoo:       __ENV.ODOO_URL   || 'https://odoo.ptkebonagung.com',
   },
 
-  // Odoo Credentials
+  // Odoo Credentials (REQUIRED — pass via environment variables)
+  // Usage: k6 run -e ODOO_USER=user@example.com -e ODOO_PASS=secret 02-odoo-accounting-test.js
   odoo: {
     database: __ENV.ODOO_DB   || 'kebonagung',
-    username: __ENV.ODOO_USER || 'devops.sitespirit@gmail.com',
-    password: __ENV.ODOO_PASS || '@Devops321#@!',
-  },
-
-  // Server Monitoring (SSH access — for reference, not used by k6 directly)
-  servers: {
-    odooService: { host: '192.168.30.11', user: 'sitespirit', pass: 'sitespiritxkba@2609381209381203' },
-    odooDb:      { host: '192.168.30.23', user: 'sitespirit', pass: 'sitespiritxkba@26210938129038901238' },
+    username: __ENV.ODOO_USER || '',
+    password: __ENV.ODOO_PASS || '',
   },
 
   // Think time range (seconds) - simulates realistic user behavior

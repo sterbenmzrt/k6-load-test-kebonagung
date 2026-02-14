@@ -1,6 +1,9 @@
 # k6 binary
 bin/
 
+# Environment variables (contains credentials!)
+.env
+
 # Test results & output
 results/
 *.json
